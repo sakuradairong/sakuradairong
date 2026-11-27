@@ -20,7 +20,7 @@
     <path d="M888 192H960" stroke="#E4EEE0" stroke-width="3"/>
 
     <path d="M884 217L875 239M933 208L924 230M981 217L972 239M1027 208L1018 230M907 251L898 273M1003 251L994 273" stroke="#A9D6AD" stroke-width="3"/>
-    <path d="M953 247C953 247 946 257 946 262C946 266 949 269 953 269C957 269 960 266 960 262C960 257 953 247Z" fill="#E4EEE0"/>
+    <path d="M953 247C953 247 946 257 946 262C946 266 949 269 953 269C957 269 960 266 960 262C960 257 953 247 953 247Z" fill="#E4EEE0"/>
 
     <ellipse cx="953" cy="300" rx="109" ry="24" stroke="#375948" stroke-width="1.5"/>
     <ellipse cx="953" cy="300" rx="73" ry="16" stroke="#608B67" stroke-width="1.5"/>
